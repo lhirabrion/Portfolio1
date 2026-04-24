@@ -1,12 +1,80 @@
 @page "/"
 
- <PageTitle>Home</PageTitle>
+<div class="menu-btn" @onclick="ToggleMenu">☰</div>
 
- <div class="card">
-     <h3>About Me</h3>
-         <p>
-                 I am a Bachelor of Science in Information Technology student who is passionate
-                         about learning web development, programming, and technology. I enjoy creating
-                                 simple yet beautiful websites and continuously improving my skills.
-        </p>
- </div>
+<!-- SIDEBAR -->
+<div class="sidebar @(isOpen ? "open" : "")">
+    <h2>Portfolio</h2>
+
+  <ul>
+           <li @onclick="() => ShowSection("home")">Home</li>
+           <li @onclick="() => ShowSection("about")">About</li>
+           <li @onclick="() => ShowSection("skills")">Skills</li>
+           <li @onclick="() => ShowSection("contact")">Contact</li>
+     </ul>
+</div>
+
+<!-- MAIN CONTENT -->
+   <div class="main">
+
+@if (currentSection == "home")
+  {
+    <div class="card center">
+       <div class="avatar">LB</div>
+        	<h1>Lhira Cassandra Brion</h1>
+        	<p>BS Information Technology</p>
+    <button @onclick="() => ShowSection("contact")">Contact Me</button>
+            </div>
+  }
+
+@if (currentSection == "about")
+ {
+     <div class="card"> 
+         <h2>About Me</h2>
+         <p>   I'm an IT student who loves building clean and functional systems.</p>
+   </div>
+  }
+
+@if (currentSection == "skills")
+  {
+      <div class="card">
+         <h2>Skills</h2>
+         
+      <div class="skill">
+         <span>HTML & CSS</span>
+          <div class="bar"><div style="width:85%"></div></div>
+    </div>
+
+     <div class="skill">
+         <span>C#</span>
+              <div class="bar"><div style="width:70%"></div></div>
+         </div>
+   </div>
+  } 
+@if (currentSection == "contact")
+  {
+    <div class="card">
+    	<h2>Contact</h2>
+
+    <input placeholder="Name" />
+    	 <input placeholder="Email" />
+    	     <textarea placeholder="Message"></textarea>
+
+       <button>Send</button>
+    </div>
+  }
+
+   </div>
+@code {
+	    bool isOpen = false;
+	        string currentSection = "home";
+
+void ToggleMenu(){	
+	  isOpen = !isOpen;
+     }
+
+void ShowSection(string section){
+	  currentSection = section;
+	      isOpen = false;
+	     }
+     }

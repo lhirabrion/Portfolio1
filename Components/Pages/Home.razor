@@ -1,80 +1,325 @@
 @page "/"
 
-<div class="menu-btn" @onclick="ToggleMenu">☰</div>
+<PageTitle>Lhira Cassandra Brion Portfolio</PageTitle>
 
-<!-- SIDEBAR -->
-<div class="sidebar @(isOpen ? "open" : "")">
-    <h2>Portfolio</h2>
+<div class="page-wrapper">
 
-  <ul>
-           <li @onclick="() => ShowSection("home")">Home</li>
-           <li @onclick="() => ShowSection("about")">About</li>
-           <li @onclick="() => ShowSection("skills")">Skills</li>
-           <li @onclick="() => ShowSection("contact")">Contact</li>
-     </ul>
-</div>
+    <div class="noise-overlay"></div>
 
-<!-- MAIN CONTENT -->
-   <div class="main">
+    <nav class="navbar">
+        <div class="nav-logo">LCB</div>
+        <ul class="nav-links">
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#goals" class="nav-link">Goals</a></li>
+            <li><a href="#dreams" class="nav-link">Dreams</a></li>
+        </ul>
+        <div class="nav-status">
+            <span class="status-dot"></span>
+            <span class="status-text">Available</span>
+        </div>
+    </nav>
 
-@if (currentSection == "home")
-  {
-    <div class="card center">
-       <div class="avatar">LB</div>
-        	<h1>Lhira Cassandra Brion</h1>
-        	<p>BS Information Technology</p>
-    <button @onclick="() => ShowSection("contact")">Contact Me</button>
+    <section class="hero" id="home">
+        <div class="hero-bg-grid"></div>
+        <div class="floating-orb orb-1"></div>
+        <div class="floating-orb orb-2"></div>
+        <div class="floating-orb orb-3"></div>
+
+        <div class="hero-content">
+            <div class="hero-eyebrow">
+                <span class="eyebrow-line"></span>
+                <span class="eyebrow-text">BSIT Student - Medellin, Cebu</span>
+                <span class="eyebrow-line"></span>
             </div>
-  }
+            <h1 class="hero-title">
+                <span class="title-line title-line-1">Lhira</span>
+                <span class="title-line title-line-2">Cassandra</span>
+                <span class="title-line title-line-3">Brion.</span>
+            </h1>
+            <p class="hero-sub">20 - Developer in the Making - Dreamer - Builder</p>
+            <div class="hero-tags">
+                <span class="tag">IT Student</span>
+                <span class="tag">Web Dev</span>
+                <span class="tag">Future Engineer</span>
+                <span class="tag">Cebuana</span>
+            </div>
+            <div class="hero-cta">
+                <a href="#about" class="btn-primary">Explore My World</a>
+                <a href="#skills" class="btn-ghost">View Skills</a>
+            </div>
+        </div>
 
-@if (currentSection == "about")
- {
-     <div class="card"> 
-         <h2>About Me</h2>
-         <p>   I'm an IT student who loves building clean and functional systems.</p>
-   </div>
-  }
+        <div class="hero-visual">
+            <div class="avatar-wrapper">
+                <div class="avatar-ring ring-outer"></div>
+                <div class="avatar-ring ring-mid"></div>
+                <div class="avatar-ring ring-inner"></div>
+                <div class="avatar-core">
+                    <span class="avatar-initials">LCB</span>
+                    <div class="avatar-glow"></div>
+                </div>
+                <div class="avatar-orbit orbit-1">
+                    <div class="orbit-dot"></div>
+                </div>
+                <div class="avatar-orbit orbit-2">
+                    <div class="orbit-dot"></div>
+                </div>
+            </div>
+            <div class="stat-card stat-card-1">
+                <span class="stat-num">20</span>
+                <span class="stat-label">Years Young</span>
+            </div>
+            <div class="stat-card stat-card-2">
+                <span class="stat-num">inf</span>
+                <span class="stat-label">Dreams</span>
+            </div>
+            <div class="stat-card stat-card-3">
+                <span class="stat-num">1st</span>
+                <span class="stat-label">Gen Dev</span>
+            </div>
+        </div>
 
-@if (currentSection == "skills")
-  {
-      <div class="card">
-         <h2>Skills</h2>
-         
-      <div class="skill">
-         <span>HTML & CSS</span>
-          <div class="bar"><div style="width:85%"></div></div>
-    </div>
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
 
-     <div class="skill">
-         <span>C#</span>
-              <div class="bar"><div style="width:70%"></div></div>
-         </div>
-   </div>
-  } 
-@if (currentSection == "contact")
-  {
-    <div class="card">
-    	<h2>Contact</h2>
+    <section class="about" id="about">
+        <div class="section-header">
+            <span class="section-num">01</span>
+            <h2 class="section-title">About Me</h2>
+            <div class="section-line"></div>
+        </div>
+        <div class="about-grid">
+            <div class="about-left">
+                <div class="about-card">
+                    <div class="card-accent"></div>
+                    <p class="about-bio">Hey there! I am <strong>Lhira Cassandra Brion</strong>, a 20-year-old Bachelor of Science in Information Technology student from the beautiful coastal town of <strong>Medellin, Cebu</strong>.</p>
+                    <p class="about-bio">I am passionate about turning ideas into digital reality, one line of code at a time. Growing up by the sea taught me that the best things in life take patience, persistence, and a little bit of saltwater courage.</p>
+                    <p class="about-bio">When I am not debugging or studying, you will find me dreaming up the next big project, exploring new tech, or simply soaking in the Cebu sunsets.</p>
+                </div>
+                <div class="info-pills">
+                    <div class="info-pill"><span class="pill-icon">📍</span><span>Medellin, Cebu, Philippines</span></div>
+                    <div class="info-pill"><span class="pill-icon">🎓</span><span>BSIT Student</span></div>
+                    <div class="info-pill"><span class="pill-icon">🎂</span><span>20 Years Old</span></div>
+                    <div class="info-pill"><span class="pill-icon">💻</span><span>Aspiring Developer</span></div>
+                </div>
+            </div>
+            <div class="about-right">
+                <div class="fun-facts">
+                    <h3 class="facts-title">Quick Facts</h3>
+                    <div class="fact-item">
+                        <div class="fact-bar" style="--w: 90%"></div>
+                        <span class="fact-label">Passion for Technology</span>
+                        <span class="fact-pct">🔥</span>
+                    </div>
+                    <div class="fact-item">
+                        <div class="fact-bar" style="--w: 85%"></div>
+                        <span class="fact-label">Love for Learning</span>
+                        <span class="fact-pct">📚</span>
+                    </div>
+                    <div class="fact-item">
+                        <div class="fact-bar" style="--w: 95%"></div>
+                        <span class="fact-label">Creative Thinking</span>
+                        <span class="fact-pct">✨</span>
+                    </div>
+                    <div class="fact-item">
+                        <div class="fact-bar" style="--w: 80%"></div>
+                        <span class="fact-label">Problem Solving</span>
+                        <span class="fact-pct">🧩</span>
+                    </div>
+                    <div class="fact-item">
+                        <div class="fact-bar" style="--w: 100%"></div>
+                        <span class="fact-label">Determination</span>
+                        <span class="fact-pct">💪</span>
+                    </div>
+                </div>
+                <div class="location-card">
+                    <div class="location-map-visual">
+                        <div class="map-dot"></div>
+                        <div class="map-pulse"></div>
+                    </div>
+                    <div class="map-label">Medellin, Cebu</div>
+                    <p class="location-desc">Island life - Warm people - Beautiful beaches</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-    <input placeholder="Name" />
-    	 <input placeholder="Email" />
-    	     <textarea placeholder="Message"></textarea>
+    <section class="skills-section" id="skills">
+        <div class="section-header">
+            <span class="section-num">02</span>
+            <h2 class="section-title">My Skills</h2>
+            <div class="section-line"></div>
+        </div>
+        <div class="skills-intro">
+            <p>Currently leveling up my tech stack - here is what I am working with:</p>
+        </div>
+        <div class="skills-grid">
+            <div class="skill-card" style="--delay: 0s">
+                <div class="skill-icon-wrap">🌐</div>
+                <h3 class="skill-name">Web Development</h3>
+                <p class="skill-desc">Building beautiful, responsive websites with HTML, CSS, and the magic of JavaScript.</p>
+                <div class="skill-level"><div class="level-bar" style="--fill: 70%"></div><span>Intermediate</span></div>
+                <div class="skill-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            </div>
+            <div class="skill-card" style="--delay: 0.1s">
+                <div class="skill-icon-wrap">⚡</div>
+                <h3 class="skill-name">C# and .NET / Blazor</h3>
+                <p class="skill-desc">Crafting powerful web apps with Blazor, because why not bring C# to the browser?</p>
+                <div class="skill-level"><div class="level-bar" style="--fill: 60%"></div><span>Learning</span></div>
+                <div class="skill-tags"><span>C#</span><span>Blazor</span><span>.NET</span></div>
+            </div>
+            <div class="skill-card" style="--delay: 0.2s">
+                <div class="skill-icon-wrap">🗄️</div>
+                <h3 class="skill-name">Database</h3>
+                <p class="skill-desc">Managing data efficiently with SQL, organizing the backbone of every great application.</p>
+                <div class="skill-level"><div class="level-bar" style="--fill: 65%"></div><span>Intermediate</span></div>
+                <div class="skill-tags"><span>SQL</span><span>MySQL</span><span>DBMS</span></div>
+            </div>
+            <div class="skill-card" style="--delay: 0.3s">
+                <div class="skill-icon-wrap">🐍</div>
+                <h3 class="skill-name">Programming</h3>
+                <p class="skill-desc">Solving problems with clean, logical code, turning complex challenges into elegant solutions.</p>
+                <div class="skill-level"><div class="level-bar" style="--fill: 65%"></div><span>Intermediate</span></div>
+                <div class="skill-tags"><span>Python</span><span>Java</span><span>C#</span></div>
+            </div>
+            <div class="skill-card" style="--delay: 0.4s">
+                <div class="skill-icon-wrap">🎨</div>
+                <h3 class="skill-name">UI / UX Design</h3>
+                <p class="skill-desc">Designing interfaces that feel good and look even better, because users deserve beauty.</p>
+                <div class="skill-level"><div class="level-bar" style="--fill: 55%"></div><span>Learning</span></div>
+                <div class="skill-tags"><span>Figma</span><span>Design Thinking</span></div>
+            </div>
+            <div class="skill-card" style="--delay: 0.5s">
+                <div class="skill-icon-wrap">🤝</div>
+                <h3 class="skill-name">Soft Skills</h3>
+                <p class="skill-desc">Communicating, collaborating, and leading with empathy, because tech is built by people.</p>
+                <div class="skill-level"><div class="level-bar" style="--fill: 88%"></div><span>Strong</span></div>
+                <div class="skill-tags"><span>Teamwork</span><span>Communication</span><span>Leadership</span></div>
+            </div>
+        </div>
+    </section>
 
-       <button>Send</button>
-    </div>
-  }
+    <section class="goals-section" id="goals">
+        <div class="section-header">
+            <span class="section-num">03</span>
+            <h2 class="section-title">My Goals</h2>
+            <div class="section-line"></div>
+        </div>
+        <div class="goals-intro">
+            <p>Every great journey starts with a clear destination. Here is where I am headed:</p>
+        </div>
+        <div class="goals-timeline">
+            <div class="timeline-track"></div>
+            <div class="timeline-item">
+                <div class="timeline-dot"><span>🎓</span></div>
+                <div class="timeline-card">
+                    <div class="tcard-header">
+                        <span class="tcard-period">Short Term</span>
+                        <span class="tcard-badge active">In Progress</span>
+                    </div>
+                    <h3>Will Graduate</h3>
+                    <p>Complete my BSIT degree. Every late-night study session is a step closer to that diploma. I want to make Medellin proud!</p>
+                    <div class="tcard-progress">
+                        <div class="tprogress-bar" style="--p: 50%"></div>
+                        <span>Halfway there!</span>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"><span>💼</span></div>
+                <div class="timeline-card">
+                    <div class="tcard-header">
+                        <span class="tcard-period">Near Future</span>
+                        <span class="tcard-badge upcoming">Upcoming</span>
+                    </div>
+                    <h3>Land My First Tech Job</h3>
+                    <p>Join a great tech company as a developer, front-end, full-stack, or software engineer. I want to turn my passion into a profession and grow every single day.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"><span>🌏</span></div>
+                <div class="timeline-card">
+                    <div class="tcard-header">
+                        <span class="tcard-period">Mid Term</span>
+                        <span class="tcard-badge upcoming">Upcoming</span>
+                    </div>
+                    <h3>Work Abroad or Remotely</h3>
+                    <p>Explore the world while building tech, whether working remotely for a global company or experiencing life in a different country. The world is my office!</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"><span>🚀</span></div>
+                <div class="timeline-card">
+                    <div class="tcard-header">
+                        <span class="tcard-period">Long Term</span>
+                        <span class="tcard-badge future">Future</span>
+                    </div>
+                    <h3>Build My Own Startup</h3>
+                    <p>Create a tech solution that makes a real difference, something that helps Filipino communities, creates jobs, and shows the world what Cebuanos can do.</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-   </div>
-@code {
-	    bool isOpen = false;
-	        string currentSection = "home";
+    <section class="dreams-section" id="dreams">
+        <div class="section-header">
+            <span class="section-num">04</span>
+            <h2 class="section-title">My Dreams</h2>
+            <div class="section-line"></div>
+        </div>
+        <div class="dreams-intro">
+            <p>Beyond goals, there are the dreams that keep me up at night in the best possible way.</p>
+        </div>
+        <div class="dreams-masonry">
+            <div class="dream-card dream-big">
+                <div class="dream-emoji">🌟</div>
+                <h3>Inspire Other Filipinos</h3>
+                <p>I dream of becoming proof that a girl from a small town in Cebu can make it big in tech. If I can do it, so can you, no matter where you are from.</p>
+                <div class="dream-sparkles">✦ ✦ ✦</div>
+            </div>
+            <div class="dream-card dream-medium">
+                <div class="dream-emoji">💻</div>
+                <h3>Create Apps That Matter</h3>
+                <p>Build software that solves real problems for real Filipinos, from agricultural tech for farmers to education tools for students like me.</p>
+            </div>
+            <div class="dream-card dream-medium">
+                <div class="dream-emoji">🌊</div>
+                <h3>Give Back to Medellin</h3>
+                <p>Return home someday as someone who has made it and help build digital infrastructure and opportunities for the youth of my hometown.</p>
+            </div>
+            <div class="dream-card dream-small">
+                <div class="dream-emoji">📱</div>
+                <h3>Launch a Mobile App</h3>
+                <p>See my own app on the Play Store with thousands of users, a product built from my own hands and ideas.</p>
+            </div>
+            <div class="dream-card dream-small">
+                <div class="dream-emoji">🎤</div>
+                <h3>Speak at Tech Events</h3>
+                <p>Share my story and knowledge at conferences, becoming a voice for Filipino women in technology.</p>
+            </div>
+            <div class="dream-card dream-wide">
+                <div class="dream-emoji">🏠</div>
+                <h3>Build a Life I am Proud Of</h3>
+                <p>Not just a career but a full, beautiful life. A home for my family, financial independence, the freedom to travel, and the peace of knowing I followed my heart all the way from Medellin, Cebu to wherever the world takes me.</p>
+                <div class="dream-quote">The sea does not ask permission to be vast, and neither will I.</div>
+            </div>
+        </div>
+    </section>
 
-void ToggleMenu(){	
-	  isOpen = !isOpen;
-     }
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">LCB</div>
+            <p class="footer-tagline">Made with love from Medellin, Cebu</p>
+            <p class="footer-name">Lhira Cassandra Brion - BSIT Student - 2024</p>
+            <div class="footer-wave">Coding from the shores of Cebu</div>
+        </div>
+    </footer>
 
-void ShowSection(string section){
-	  currentSection = section;
-	      isOpen = false;
-	     }
-     }
+</div>
